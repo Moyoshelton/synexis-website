@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import RouteScrollManager from "@/components/layout/RouteScrollManager";
 import "./globals.css";
 
@@ -22,6 +23,13 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
+      <head>
+        <Script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="16aBWBJGrFCV7NzttXhW4Q"
+          strategy="beforeInteractive"
+        />
+      </head>
       <body className="min-h-full flex flex-col">
         <RouteScrollManager />
         {children}
