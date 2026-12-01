@@ -4,6 +4,7 @@ import RouteScrollManager from "@/components/layout/RouteScrollManager";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://synexistech.co.zw"),
   title: {
     default: "Synexis Technologies | Beyond the Expected",
     template: "%s | Synexis Technologies",
